@@ -1,0 +1,69 @@
+# fid: DBI-LOCAL
+$$.Message.Type = "json:compact"
+
+var $model   = MLP.newMl()
+var $input   = MLP.newMl()
+var $entList = MLP.newMl()
+
+scope(fid: SAIDTFZEHRFDCNJY4YDUCZES7T2XSRSF6):
+  sql:
+    showschema()
+  $model = $$.mlresult.sql.Show.Script
+  $model = mlCDM($model)
+  $$.mlresult.remove('SQL')
+
+scope(fid: DBU-LOCAL):
+  $input.clearImp()
+  $input.as = '$none:$none:Ent'
+  $input.enterprise.id.ne = ''
+  $entList = find($input, MLP.newMl())
+
+var $modelNameList = MLP.newMl()
+var $modelMap      = MLP.newMl()
+var $detailMap     = MLP.newMl()
+
+foreach(key: var $key, value: var $value, in:, from: $model):
+  var $hasEntId = false
+  var $name = ''
+
+  foreach(key: var $k, value: var $v, in:, from: $value):
+    var $vString = $v.replace('.', '-')
+    $vString = $vString.replace('WaterSystemNS-WaterSystemMetaModel-', '')
+    var $list = $vString.toString().split('-')
+    if ($list.valueby(1, 'none') != 'DBA'):
+      break
+    if ($name == ''):
+      $name = $list.valueby(2, 'none')
+      log = $name
+
+    if (useof $modelMap.name.($key) == undefined):
+      $modelMap.name.($key) = $name
+    if (useof $detailMap.($name) == undefined):
+      $detailMap.($name).model_id = $key
+
+    if ($list.valueby(3, 'none') == 'owner'):
+      $modelNameList.($name).owner = true
+      if (useof $modelMap.owner.($key) == undefined):
+        $modelMap.owner.($key) = $k
+
+    if ($list.valueby(3, 'none') == 'enterpriseId'):
+      $modelNameList.($name).enterpriseId = true
+      if (useof $modelMap.enterpriseId.($key) == undefined):
+        $modelMap.enterpriseId.($key) = $k
+
+    var $attribute = $list.valueby(3, 'none')
+    if ($attribute == 'none'):
+      continue
+
+    if ($attribute == 'target'):
+      $modelNameList.($name).target = true
+      if (useof $modelMap.target.($key) == undefined):
+        $modelMap.target.($key) = $k
+    else:
+      $detailMap.($name).attribute_list.($attribute) = $k
+
+foreach(value: var $ent, in: Ent, from: $entList):
+  $modelMap.ent_map.($ent.orgId) = $ent.id
+
+$$.mlresult.Hashmap = $modelMap
+$$.mlresult.Details = $detailMap

@@ -1,0 +1,28 @@
+?   	sqlconnector/cmd	[no test files]
+=== RUN   TestConnect
+Successfully connected to Postgres!
+--- PASS: TestConnect (0.04s)
+=== RUN   TestCreateRecord
+Successfully connected to Postgres!
+2025/10/21 15:25:49 Field mappings loaded successfully. 305 models found.
+2025/10/21 15:25:49 Executing query: INSERT INTO mk33x3ddgnn56vwj (v6xtta7jsl7libut) VALUES ($1) with params: [Test123]
+2025/10/21 15:25:49 Error creating record: pq: null value in column "xi" violates not-null constraint
+    crud_test.go:34: Expected error due to NOT NULL constraints: pq: null value in column "xi" violates not-null constraint
+--- PASS: TestCreateRecord (0.05s)
+=== RUN   TestFindRecord
+Successfully connected to Postgres!
+2025/10/21 15:25:49 Field mappings loaded successfully. 305 models found.
+2025/10/21 15:25:49 Executing query: SELECT * FROM mk33x3ddgnn56vwj WHERE v6xtta7jsl7libut = $1 with params: [Test]
+2025/10/21 15:25:49 Records retrieved successfully.
+    crud_test.go:75: Successfully queried table with 15 columns
+--- PASS: TestFindRecord (0.04s)
+=== RUN   TestFindRecordMultipleFilters
+Successfully connected to Postgres!
+2025/10/21 15:25:49 Field mappings loaded successfully. 305 models found.
+2025/10/21 15:25:49 Executing query: SELECT * FROM mk33x3ddgnn56vwj WHERE v6xtta7jsl7libut = $1 AND f3lmipwewc4mlcss = $2 with params: [Test admin]
+2025/10/21 15:25:49 Records retrieved successfully.
+    crud_test.go:106: Successfully queried with multiple filters
+--- PASS: TestFindRecordMultipleFilters (0.04s)
+PASS
+ok  	sqlconnector/internal/db	(cached)
+?   	sqlconnector/internal/models	[no test files]
