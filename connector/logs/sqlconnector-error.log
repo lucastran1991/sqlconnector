@@ -1,0 +1,383 @@
+2025-10-21T15:52:15: 2025/10/21 15:52:15 🚀 Starting SQL Connector API Server...
+2025-10-21T15:52:15: 2025/10/21 15:52:15 Failed to open config file: open ../../postgres.config: no such file or directory
+2025-10-21T15:52:15: 2025/10/21 15:52:15 🚀 Starting SQL Connector API Server...
+2025-10-21T15:52:15: 2025/10/21 15:52:15 Failed to open config file: open ../../postgres.config: no such file or directory
+2025-10-21T15:52:15: 2025/10/21 15:52:15 🚀 Starting SQL Connector API Server...
+2025-10-21T15:52:15: 2025/10/21 15:52:15 Failed to open config file: open ../../postgres.config: no such file or directory
+2025-10-21T15:52:15: 2025/10/21 15:52:15 🚀 Starting SQL Connector API Server...
+2025-10-21T15:52:15: 2025/10/21 15:52:15 Failed to open config file: open ../../postgres.config: no such file or directory
+2025-10-21T15:52:15: 2025/10/21 15:52:15 🚀 Starting SQL Connector API Server...
+2025-10-21T15:52:15: 2025/10/21 15:52:15 Failed to open config file: open ../../postgres.config: no such file or directory
+2025-10-21T15:52:15: 2025/10/21 15:52:15 🚀 Starting SQL Connector API Server...
+2025-10-21T15:52:15: 2025/10/21 15:52:15 Failed to open config file: open ../../postgres.config: no such file or directory
+2025-10-21T15:52:15: 2025/10/21 15:52:15 🚀 Starting SQL Connector API Server...
+2025-10-21T15:52:15: 2025/10/21 15:52:15 Failed to open config file: open ../../postgres.config: no such file or directory
+2025-10-21T15:52:15: 2025/10/21 15:52:15 🚀 Starting SQL Connector API Server...
+2025-10-21T15:52:15: 2025/10/21 15:52:15 Failed to open config file: open ../../postgres.config: no such file or directory
+2025-10-21T15:52:15: 2025/10/21 15:52:15 🚀 Starting SQL Connector API Server...
+2025-10-21T15:52:15: 2025/10/21 15:52:15 Failed to open config file: open ../../postgres.config: no such file or directory
+2025-10-21T15:52:15: 2025/10/21 15:52:15 🚀 Starting SQL Connector API Server...
+2025-10-21T15:52:15: 2025/10/21 15:52:15 Failed to open config file: open ../../postgres.config: no such file or directory
+2025-10-21T15:52:15: 2025/10/21 15:52:15 🚀 Starting SQL Connector API Server...
+2025-10-21T15:52:15: 2025/10/21 15:52:15 Failed to open config file: open ../../postgres.config: no such file or directory
+2025-10-21T15:52:15: 2025/10/21 15:52:15 🚀 Starting SQL Connector API Server...
+2025-10-21T15:52:15: 2025/10/21 15:52:15 Failed to open config file: open ../../postgres.config: no such file or directory
+2025-10-21T15:52:15: 2025/10/21 15:52:15 🚀 Starting SQL Connector API Server...
+2025-10-21T15:52:15: 2025/10/21 15:52:15 Failed to open config file: open ../../postgres.config: no such file or directory
+2025-10-21T15:52:15: 2025/10/21 15:52:15 🚀 Starting SQL Connector API Server...
+2025-10-21T15:52:15: 2025/10/21 15:52:15 Failed to open config file: open ../../postgres.config: no such file or directory
+2025-10-21T15:52:16: 2025/10/21 15:52:16 🚀 Starting SQL Connector API Server...
+2025-10-21T15:52:16: 2025/10/21 15:52:16 Failed to open config file: open ../../postgres.config: no such file or directory
+2025-10-21T15:52:16: 2025/10/21 15:52:16 🚀 Starting SQL Connector API Server...
+2025-10-21T15:52:16: 2025/10/21 15:52:16 Failed to open config file: open ../../postgres.config: no such file or directory
+2025-10-21T15:52:58: 2025/10/21 15:52:58 🚀 Starting SQL Connector API Server...
+2025-10-21T15:52:58: 2025/10/21 15:52:58 ✅ Database connected successfully
+2025-10-21T15:52:58: 2025/10/21 15:52:58 Field mappings loaded successfully. 305 models found.
+2025-10-21T15:52:58: 2025/10/21 15:52:58 ✅ Model mappings loaded successfully
+2025-10-21T15:52:58: 2025/10/21 15:52:58 🌐 Server starting on port 8080
+2025-10-21T15:52:58: 2025/10/21 15:52:58 📚 API Documentation:
+2025-10-21T15:52:58: 2025/10/21 15:52:58    GET  /health              - Health check
+2025-10-21T15:52:58: 2025/10/21 15:52:58    GET  /api/v1/models       - List all models
+2025-10-21T15:52:58: 2025/10/21 15:52:58    GET  /api/v1/model/:name  - Get model info
+2025-10-21T15:52:58: 2025/10/21 15:52:58    POST /api/v1/find         - Find records (READ)
+2025-10-21T15:52:58: 2025/10/21 15:52:58    POST /api/v1/create       - Create record (CREATE)
+2025-10-21T15:52:58: 2025/10/21 15:52:58    POST /api/v1/update       - Update record (UPDATE)
+2025-10-21T15:52:58: 2025/10/21 15:52:58    POST /api/v1/delete       - Delete record (DELETE)
+2025-10-21T15:52:58: 2025/10/21 15:52:58 
+2025-10-21T15:52:58: 2025/10/21 15:52:58 ✨ Server is ready at http://localhost:8080
+2025-10-21T15:52:58: [GIN-debug] [ERROR] listen tcp :8080: bind: address already in use
+2025-10-21T15:52:58: 2025/10/21 15:52:58 ❌ Failed to start server: listen tcp :8080: bind: address already in use
+2025-10-21T15:52:58: 2025/10/21 15:52:58 🚀 Starting SQL Connector API Server...
+2025-10-21T15:52:58: 2025/10/21 15:52:58 ✅ Database connected successfully
+2025-10-21T15:52:58: 2025/10/21 15:52:58 Field mappings loaded successfully. 305 models found.
+2025-10-21T15:52:58: 2025/10/21 15:52:58 ✅ Model mappings loaded successfully
+2025-10-21T15:52:58: 2025/10/21 15:52:58 🌐 Server starting on port 8080
+2025-10-21T15:52:58: 2025/10/21 15:52:58 📚 API Documentation:
+2025-10-21T15:52:58: 2025/10/21 15:52:58    GET  /health              - Health check
+2025-10-21T15:52:58: 2025/10/21 15:52:58    GET  /api/v1/models       - List all models
+2025-10-21T15:52:58: 2025/10/21 15:52:58    GET  /api/v1/model/:name  - Get model info
+2025-10-21T15:52:58: 2025/10/21 15:52:58    POST /api/v1/find         - Find records (READ)
+2025-10-21T15:52:58: 2025/10/21 15:52:58    POST /api/v1/create       - Create record (CREATE)
+2025-10-21T15:52:58: 2025/10/21 15:52:58    POST /api/v1/update       - Update record (UPDATE)
+2025-10-21T15:52:58: 2025/10/21 15:52:58    POST /api/v1/delete       - Delete record (DELETE)
+2025-10-21T15:52:58: 2025/10/21 15:52:58 
+2025-10-21T15:52:58: 2025/10/21 15:52:58 ✨ Server is ready at http://localhost:8080
+2025-10-21T15:52:58: [GIN-debug] [ERROR] listen tcp :8080: bind: address already in use
+2025-10-21T15:52:58: 2025/10/21 15:52:58 ❌ Failed to start server: listen tcp :8080: bind: address already in use
+2025-10-21T15:52:58: 2025/10/21 15:52:58 🚀 Starting SQL Connector API Server...
+2025-10-21T15:52:58: 2025/10/21 15:52:58 ✅ Database connected successfully
+2025-10-21T15:52:58: 2025/10/21 15:52:58 Field mappings loaded successfully. 305 models found.
+2025-10-21T15:52:58: 2025/10/21 15:52:58 ✅ Model mappings loaded successfully
+2025-10-21T15:52:58: 2025/10/21 15:52:58 🌐 Server starting on port 8080
+2025-10-21T15:52:58: 2025/10/21 15:52:58 📚 API Documentation:
+2025-10-21T15:52:58: 2025/10/21 15:52:58    GET  /health              - Health check
+2025-10-21T15:52:58: 2025/10/21 15:52:58    GET  /api/v1/models       - List all models
+2025-10-21T15:52:58: 2025/10/21 15:52:58    GET  /api/v1/model/:name  - Get model info
+2025-10-21T15:52:58: 2025/10/21 15:52:58    POST /api/v1/find         - Find records (READ)
+2025-10-21T15:52:58: 2025/10/21 15:52:58    POST /api/v1/create       - Create record (CREATE)
+2025-10-21T15:52:58: 2025/10/21 15:52:58    POST /api/v1/update       - Update record (UPDATE)
+2025-10-21T15:52:58: 2025/10/21 15:52:58    POST /api/v1/delete       - Delete record (DELETE)
+2025-10-21T15:52:58: 2025/10/21 15:52:58 
+2025-10-21T15:52:58: 2025/10/21 15:52:58 ✨ Server is ready at http://localhost:8080
+2025-10-21T15:52:58: [GIN-debug] [ERROR] listen tcp :8080: bind: address already in use
+2025-10-21T15:52:58: 2025/10/21 15:52:58 ❌ Failed to start server: listen tcp :8080: bind: address already in use
+2025-10-21T15:52:59: 2025/10/21 15:52:59 🚀 Starting SQL Connector API Server...
+2025-10-21T15:52:59: 2025/10/21 15:52:59 ✅ Database connected successfully
+2025-10-21T15:52:59: 2025/10/21 15:52:59 Field mappings loaded successfully. 305 models found.
+2025-10-21T15:52:59: 2025/10/21 15:52:59 ✅ Model mappings loaded successfully
+2025-10-21T15:52:59: 2025/10/21 15:52:59 🌐 Server starting on port 8080
+2025-10-21T15:52:59: 2025/10/21 15:52:59 📚 API Documentation:
+2025-10-21T15:52:59: 2025/10/21 15:52:59    GET  /health              - Health check
+2025-10-21T15:52:59: 2025/10/21 15:52:59    GET  /api/v1/models       - List all models
+2025-10-21T15:52:59: 2025/10/21 15:52:59    GET  /api/v1/model/:name  - Get model info
+2025-10-21T15:52:59: 2025/10/21 15:52:59    POST /api/v1/find         - Find records (READ)
+2025-10-21T15:52:59: 2025/10/21 15:52:59    POST /api/v1/create       - Create record (CREATE)
+2025-10-21T15:52:59: 2025/10/21 15:52:59    POST /api/v1/update       - Update record (UPDATE)
+2025-10-21T15:52:59: 2025/10/21 15:52:59    POST /api/v1/delete       - Delete record (DELETE)
+2025-10-21T15:52:59: 2025/10/21 15:52:59 
+2025-10-21T15:52:59: 2025/10/21 15:52:59 ✨ Server is ready at http://localhost:8080
+2025-10-21T15:52:59: [GIN-debug] [ERROR] listen tcp :8080: bind: address already in use
+2025-10-21T15:52:59: 2025/10/21 15:52:59 ❌ Failed to start server: listen tcp :8080: bind: address already in use
+2025-10-21T15:52:59: 2025/10/21 15:52:59 🚀 Starting SQL Connector API Server...
+2025-10-21T15:52:59: 2025/10/21 15:52:59 ✅ Database connected successfully
+2025-10-21T15:52:59: 2025/10/21 15:52:59 Field mappings loaded successfully. 305 models found.
+2025-10-21T15:52:59: 2025/10/21 15:52:59 ✅ Model mappings loaded successfully
+2025-10-21T15:52:59: 2025/10/21 15:52:59 🌐 Server starting on port 8080
+2025-10-21T15:52:59: 2025/10/21 15:52:59 📚 API Documentation:
+2025-10-21T15:52:59: 2025/10/21 15:52:59    GET  /health              - Health check
+2025-10-21T15:52:59: 2025/10/21 15:52:59    GET  /api/v1/models       - List all models
+2025-10-21T15:52:59: 2025/10/21 15:52:59    GET  /api/v1/model/:name  - Get model info
+2025-10-21T15:52:59: 2025/10/21 15:52:59    POST /api/v1/find         - Find records (READ)
+2025-10-21T15:52:59: 2025/10/21 15:52:59    POST /api/v1/create       - Create record (CREATE)
+2025-10-21T15:52:59: 2025/10/21 15:52:59    POST /api/v1/update       - Update record (UPDATE)
+2025-10-21T15:52:59: 2025/10/21 15:52:59    POST /api/v1/delete       - Delete record (DELETE)
+2025-10-21T15:52:59: 2025/10/21 15:52:59 
+2025-10-21T15:52:59: 2025/10/21 15:52:59 ✨ Server is ready at http://localhost:8080
+2025-10-21T15:52:59: [GIN-debug] [ERROR] listen tcp :8080: bind: address already in use
+2025-10-21T15:52:59: 2025/10/21 15:52:59 ❌ Failed to start server: listen tcp :8080: bind: address already in use
+2025-10-21T15:52:59: 2025/10/21 15:52:59 🚀 Starting SQL Connector API Server...
+2025-10-21T15:52:59: 2025/10/21 15:52:59 ✅ Database connected successfully
+2025-10-21T15:52:59: 2025/10/21 15:52:59 Field mappings loaded successfully. 305 models found.
+2025-10-21T15:52:59: 2025/10/21 15:52:59 ✅ Model mappings loaded successfully
+2025-10-21T15:52:59: 2025/10/21 15:52:59 🌐 Server starting on port 8080
+2025-10-21T15:52:59: 2025/10/21 15:52:59 📚 API Documentation:
+2025-10-21T15:52:59: 2025/10/21 15:52:59    GET  /health              - Health check
+2025-10-21T15:52:59: 2025/10/21 15:52:59    GET  /api/v1/models       - List all models
+2025-10-21T15:52:59: 2025/10/21 15:52:59    GET  /api/v1/model/:name  - Get model info
+2025-10-21T15:52:59: 2025/10/21 15:52:59    POST /api/v1/find         - Find records (READ)
+2025-10-21T15:52:59: 2025/10/21 15:52:59    POST /api/v1/create       - Create record (CREATE)
+2025-10-21T15:52:59: 2025/10/21 15:52:59    POST /api/v1/update       - Update record (UPDATE)
+2025-10-21T15:52:59: 2025/10/21 15:52:59    POST /api/v1/delete       - Delete record (DELETE)
+2025-10-21T15:52:59: 2025/10/21 15:52:59 
+2025-10-21T15:52:59: 2025/10/21 15:52:59 ✨ Server is ready at http://localhost:8080
+2025-10-21T15:52:59: [GIN-debug] [ERROR] listen tcp :8080: bind: address already in use
+2025-10-21T15:52:59: 2025/10/21 15:52:59 ❌ Failed to start server: listen tcp :8080: bind: address already in use
+2025-10-21T15:52:59: 2025/10/21 15:52:59 🚀 Starting SQL Connector API Server...
+2025-10-21T15:52:59: 2025/10/21 15:52:59 ✅ Database connected successfully
+2025-10-21T15:52:59: 2025/10/21 15:52:59 Field mappings loaded successfully. 305 models found.
+2025-10-21T15:52:59: 2025/10/21 15:52:59 ✅ Model mappings loaded successfully
+2025-10-21T15:52:59: 2025/10/21 15:52:59 🌐 Server starting on port 8080
+2025-10-21T15:52:59: 2025/10/21 15:52:59 📚 API Documentation:
+2025-10-21T15:52:59: 2025/10/21 15:52:59    GET  /health              - Health check
+2025-10-21T15:52:59: 2025/10/21 15:52:59    GET  /api/v1/models       - List all models
+2025-10-21T15:52:59: 2025/10/21 15:52:59    GET  /api/v1/model/:name  - Get model info
+2025-10-21T15:52:59: 2025/10/21 15:52:59    POST /api/v1/find         - Find records (READ)
+2025-10-21T15:52:59: 2025/10/21 15:52:59    POST /api/v1/create       - Create record (CREATE)
+2025-10-21T15:52:59: 2025/10/21 15:52:59    POST /api/v1/update       - Update record (UPDATE)
+2025-10-21T15:52:59: 2025/10/21 15:52:59    POST /api/v1/delete       - Delete record (DELETE)
+2025-10-21T15:52:59: 2025/10/21 15:52:59 
+2025-10-21T15:52:59: 2025/10/21 15:52:59 ✨ Server is ready at http://localhost:8080
+2025-10-21T15:52:59: [GIN-debug] [ERROR] listen tcp :8080: bind: address already in use
+2025-10-21T15:52:59: 2025/10/21 15:52:59 ❌ Failed to start server: listen tcp :8080: bind: address already in use
+2025-10-21T15:52:59: 2025/10/21 15:52:59 🚀 Starting SQL Connector API Server...
+2025-10-21T15:52:59: 2025/10/21 15:52:59 ✅ Database connected successfully
+2025-10-21T15:52:59: 2025/10/21 15:52:59 Field mappings loaded successfully. 305 models found.
+2025-10-21T15:52:59: 2025/10/21 15:52:59 ✅ Model mappings loaded successfully
+2025-10-21T15:52:59: 2025/10/21 15:52:59 🌐 Server starting on port 8080
+2025-10-21T15:52:59: 2025/10/21 15:52:59 📚 API Documentation:
+2025-10-21T15:52:59: 2025/10/21 15:52:59    GET  /health              - Health check
+2025-10-21T15:52:59: 2025/10/21 15:52:59    GET  /api/v1/models       - List all models
+2025-10-21T15:52:59: 2025/10/21 15:52:59    GET  /api/v1/model/:name  - Get model info
+2025-10-21T15:52:59: 2025/10/21 15:52:59    POST /api/v1/find         - Find records (READ)
+2025-10-21T15:52:59: 2025/10/21 15:52:59    POST /api/v1/create       - Create record (CREATE)
+2025-10-21T15:52:59: 2025/10/21 15:52:59    POST /api/v1/update       - Update record (UPDATE)
+2025-10-21T15:52:59: 2025/10/21 15:52:59    POST /api/v1/delete       - Delete record (DELETE)
+2025-10-21T15:52:59: 2025/10/21 15:52:59 
+2025-10-21T15:52:59: 2025/10/21 15:52:59 ✨ Server is ready at http://localhost:8080
+2025-10-21T15:52:59: [GIN-debug] [ERROR] listen tcp :8080: bind: address already in use
+2025-10-21T15:52:59: 2025/10/21 15:52:59 ❌ Failed to start server: listen tcp :8080: bind: address already in use
+2025-10-21T15:52:59: 2025/10/21 15:52:59 🚀 Starting SQL Connector API Server...
+2025-10-21T15:52:59: 2025/10/21 15:52:59 ✅ Database connected successfully
+2025-10-21T15:52:59: 2025/10/21 15:52:59 Field mappings loaded successfully. 305 models found.
+2025-10-21T15:52:59: 2025/10/21 15:52:59 ✅ Model mappings loaded successfully
+2025-10-21T15:52:59: 2025/10/21 15:52:59 🌐 Server starting on port 8080
+2025-10-21T15:52:59: 2025/10/21 15:52:59 📚 API Documentation:
+2025-10-21T15:52:59: 2025/10/21 15:52:59    GET  /health              - Health check
+2025-10-21T15:52:59: 2025/10/21 15:52:59    GET  /api/v1/models       - List all models
+2025-10-21T15:52:59: 2025/10/21 15:52:59    GET  /api/v1/model/:name  - Get model info
+2025-10-21T15:52:59: 2025/10/21 15:52:59    POST /api/v1/find         - Find records (READ)
+2025-10-21T15:52:59: 2025/10/21 15:52:59    POST /api/v1/create       - Create record (CREATE)
+2025-10-21T15:52:59: 2025/10/21 15:52:59    POST /api/v1/update       - Update record (UPDATE)
+2025-10-21T15:52:59: 2025/10/21 15:52:59    POST /api/v1/delete       - Delete record (DELETE)
+2025-10-21T15:52:59: 2025/10/21 15:52:59 
+2025-10-21T15:52:59: 2025/10/21 15:52:59 ✨ Server is ready at http://localhost:8080
+2025-10-21T15:52:59: [GIN-debug] [ERROR] listen tcp :8080: bind: address already in use
+2025-10-21T15:52:59: 2025/10/21 15:52:59 ❌ Failed to start server: listen tcp :8080: bind: address already in use
+2025-10-21T15:52:59: 2025/10/21 15:52:59 🚀 Starting SQL Connector API Server...
+2025-10-21T15:52:59: 2025/10/21 15:52:59 ✅ Database connected successfully
+2025-10-21T15:52:59: 2025/10/21 15:52:59 Field mappings loaded successfully. 305 models found.
+2025-10-21T15:52:59: 2025/10/21 15:52:59 ✅ Model mappings loaded successfully
+2025-10-21T15:52:59: 2025/10/21 15:52:59 🌐 Server starting on port 8080
+2025-10-21T15:52:59: 2025/10/21 15:52:59 📚 API Documentation:
+2025-10-21T15:52:59: 2025/10/21 15:52:59    GET  /health              - Health check
+2025-10-21T15:52:59: 2025/10/21 15:52:59    GET  /api/v1/models       - List all models
+2025-10-21T15:52:59: 2025/10/21 15:52:59    GET  /api/v1/model/:name  - Get model info
+2025-10-21T15:52:59: 2025/10/21 15:52:59    POST /api/v1/find         - Find records (READ)
+2025-10-21T15:52:59: 2025/10/21 15:52:59    POST /api/v1/create       - Create record (CREATE)
+2025-10-21T15:52:59: 2025/10/21 15:52:59    POST /api/v1/update       - Update record (UPDATE)
+2025-10-21T15:52:59: 2025/10/21 15:52:59    POST /api/v1/delete       - Delete record (DELETE)
+2025-10-21T15:52:59: 2025/10/21 15:52:59 
+2025-10-21T15:52:59: 2025/10/21 15:52:59 ✨ Server is ready at http://localhost:8080
+2025-10-21T15:52:59: [GIN-debug] [ERROR] listen tcp :8080: bind: address already in use
+2025-10-21T15:52:59: 2025/10/21 15:52:59 ❌ Failed to start server: listen tcp :8080: bind: address already in use
+2025-10-21T15:52:59: 2025/10/21 15:52:59 🚀 Starting SQL Connector API Server...
+2025-10-21T15:52:59: 2025/10/21 15:52:59 ✅ Database connected successfully
+2025-10-21T15:52:59: 2025/10/21 15:52:59 Field mappings loaded successfully. 305 models found.
+2025-10-21T15:52:59: 2025/10/21 15:52:59 ✅ Model mappings loaded successfully
+2025-10-21T15:52:59: 2025/10/21 15:52:59 🌐 Server starting on port 8080
+2025-10-21T15:52:59: 2025/10/21 15:52:59 📚 API Documentation:
+2025-10-21T15:52:59: 2025/10/21 15:52:59    GET  /health              - Health check
+2025-10-21T15:52:59: 2025/10/21 15:52:59    GET  /api/v1/models       - List all models
+2025-10-21T15:52:59: 2025/10/21 15:52:59    GET  /api/v1/model/:name  - Get model info
+2025-10-21T15:52:59: 2025/10/21 15:52:59    POST /api/v1/find         - Find records (READ)
+2025-10-21T15:52:59: 2025/10/21 15:52:59    POST /api/v1/create       - Create record (CREATE)
+2025-10-21T15:52:59: 2025/10/21 15:52:59    POST /api/v1/update       - Update record (UPDATE)
+2025-10-21T15:52:59: 2025/10/21 15:52:59    POST /api/v1/delete       - Delete record (DELETE)
+2025-10-21T15:52:59: 2025/10/21 15:52:59 
+2025-10-21T15:52:59: 2025/10/21 15:52:59 ✨ Server is ready at http://localhost:8080
+2025-10-21T15:52:59: [GIN-debug] [ERROR] listen tcp :8080: bind: address already in use
+2025-10-21T15:52:59: 2025/10/21 15:52:59 ❌ Failed to start server: listen tcp :8080: bind: address already in use
+2025-10-21T15:52:59: 2025/10/21 15:52:59 🚀 Starting SQL Connector API Server...
+2025-10-21T15:52:59: 2025/10/21 15:52:59 ✅ Database connected successfully
+2025-10-21T15:52:59: 2025/10/21 15:52:59 Field mappings loaded successfully. 305 models found.
+2025-10-21T15:52:59: 2025/10/21 15:52:59 ✅ Model mappings loaded successfully
+2025-10-21T15:52:59: 2025/10/21 15:52:59 🌐 Server starting on port 8080
+2025-10-21T15:52:59: 2025/10/21 15:52:59 📚 API Documentation:
+2025-10-21T15:52:59: 2025/10/21 15:52:59    GET  /health              - Health check
+2025-10-21T15:52:59: 2025/10/21 15:52:59    GET  /api/v1/models       - List all models
+2025-10-21T15:52:59: 2025/10/21 15:52:59    GET  /api/v1/model/:name  - Get model info
+2025-10-21T15:52:59: 2025/10/21 15:52:59    POST /api/v1/find         - Find records (READ)
+2025-10-21T15:52:59: 2025/10/21 15:52:59    POST /api/v1/create       - Create record (CREATE)
+2025-10-21T15:52:59: 2025/10/21 15:52:59    POST /api/v1/update       - Update record (UPDATE)
+2025-10-21T15:52:59: 2025/10/21 15:52:59    POST /api/v1/delete       - Delete record (DELETE)
+2025-10-21T15:52:59: 2025/10/21 15:52:59 
+2025-10-21T15:52:59: 2025/10/21 15:52:59 ✨ Server is ready at http://localhost:8080
+2025-10-21T15:52:59: [GIN-debug] [ERROR] listen tcp :8080: bind: address already in use
+2025-10-21T15:52:59: 2025/10/21 15:52:59 ❌ Failed to start server: listen tcp :8080: bind: address already in use
+2025-10-21T15:52:59: 2025/10/21 15:52:59 🚀 Starting SQL Connector API Server...
+2025-10-21T15:52:59: 2025/10/21 15:52:59 ✅ Database connected successfully
+2025-10-21T15:52:59: 2025/10/21 15:52:59 Field mappings loaded successfully. 305 models found.
+2025-10-21T15:52:59: 2025/10/21 15:52:59 ✅ Model mappings loaded successfully
+2025-10-21T15:52:59: 2025/10/21 15:52:59 🌐 Server starting on port 8080
+2025-10-21T15:52:59: 2025/10/21 15:52:59 📚 API Documentation:
+2025-10-21T15:52:59: 2025/10/21 15:52:59    GET  /health              - Health check
+2025-10-21T15:52:59: 2025/10/21 15:52:59    GET  /api/v1/models       - List all models
+2025-10-21T15:52:59: 2025/10/21 15:52:59    GET  /api/v1/model/:name  - Get model info
+2025-10-21T15:52:59: 2025/10/21 15:52:59    POST /api/v1/find         - Find records (READ)
+2025-10-21T15:52:59: 2025/10/21 15:52:59    POST /api/v1/create       - Create record (CREATE)
+2025-10-21T15:52:59: 2025/10/21 15:52:59    POST /api/v1/update       - Update record (UPDATE)
+2025-10-21T15:52:59: 2025/10/21 15:52:59    POST /api/v1/delete       - Delete record (DELETE)
+2025-10-21T15:52:59: 2025/10/21 15:52:59 
+2025-10-21T15:52:59: 2025/10/21 15:52:59 ✨ Server is ready at http://localhost:8080
+2025-10-21T15:52:59: [GIN-debug] [ERROR] listen tcp :8080: bind: address already in use
+2025-10-21T15:52:59: 2025/10/21 15:52:59 ❌ Failed to start server: listen tcp :8080: bind: address already in use
+2025-10-21T15:52:59: 2025/10/21 15:52:59 🚀 Starting SQL Connector API Server...
+2025-10-21T15:52:59: 2025/10/21 15:52:59 ✅ Database connected successfully
+2025-10-21T15:52:59: 2025/10/21 15:52:59 Field mappings loaded successfully. 305 models found.
+2025-10-21T15:52:59: 2025/10/21 15:52:59 ✅ Model mappings loaded successfully
+2025-10-21T15:52:59: 2025/10/21 15:52:59 🌐 Server starting on port 8080
+2025-10-21T15:52:59: 2025/10/21 15:52:59 📚 API Documentation:
+2025-10-21T15:52:59: 2025/10/21 15:52:59    GET  /health              - Health check
+2025-10-21T15:52:59: 2025/10/21 15:52:59    GET  /api/v1/models       - List all models
+2025-10-21T15:52:59: 2025/10/21 15:52:59    GET  /api/v1/model/:name  - Get model info
+2025-10-21T15:52:59: 2025/10/21 15:52:59    POST /api/v1/find         - Find records (READ)
+2025-10-21T15:52:59: 2025/10/21 15:52:59    POST /api/v1/create       - Create record (CREATE)
+2025-10-21T15:52:59: 2025/10/21 15:52:59    POST /api/v1/update       - Update record (UPDATE)
+2025-10-21T15:52:59: 2025/10/21 15:52:59    POST /api/v1/delete       - Delete record (DELETE)
+2025-10-21T15:52:59: 2025/10/21 15:52:59 
+2025-10-21T15:52:59: 2025/10/21 15:52:59 ✨ Server is ready at http://localhost:8080
+2025-10-21T15:52:59: [GIN-debug] [ERROR] listen tcp :8080: bind: address already in use
+2025-10-21T15:52:59: 2025/10/21 15:52:59 ❌ Failed to start server: listen tcp :8080: bind: address already in use
+2025-10-21T15:52:59: 2025/10/21 15:52:59 🚀 Starting SQL Connector API Server...
+2025-10-21T15:52:59: 2025/10/21 15:52:59 ✅ Database connected successfully
+2025-10-21T15:52:59: 2025/10/21 15:52:59 Field mappings loaded successfully. 305 models found.
+2025-10-21T15:52:59: 2025/10/21 15:52:59 ✅ Model mappings loaded successfully
+2025-10-21T15:52:59: 2025/10/21 15:52:59 🌐 Server starting on port 8080
+2025-10-21T15:52:59: 2025/10/21 15:52:59 📚 API Documentation:
+2025-10-21T15:52:59: 2025/10/21 15:52:59    GET  /health              - Health check
+2025-10-21T15:52:59: 2025/10/21 15:52:59    GET  /api/v1/models       - List all models
+2025-10-21T15:52:59: 2025/10/21 15:52:59    GET  /api/v1/model/:name  - Get model info
+2025-10-21T15:52:59: 2025/10/21 15:52:59    POST /api/v1/find         - Find records (READ)
+2025-10-21T15:52:59: 2025/10/21 15:52:59    POST /api/v1/create       - Create record (CREATE)
+2025-10-21T15:52:59: 2025/10/21 15:52:59    POST /api/v1/update       - Update record (UPDATE)
+2025-10-21T15:52:59: 2025/10/21 15:52:59    POST /api/v1/delete       - Delete record (DELETE)
+2025-10-21T15:52:59: 2025/10/21 15:52:59 
+2025-10-21T15:52:59: 2025/10/21 15:52:59 ✨ Server is ready at http://localhost:8080
+2025-10-21T15:52:59: [GIN-debug] [ERROR] listen tcp :8080: bind: address already in use
+2025-10-21T15:52:59: 2025/10/21 15:52:59 ❌ Failed to start server: listen tcp :8080: bind: address already in use
+2025-10-21T15:52:59: 2025/10/21 15:52:59 🚀 Starting SQL Connector API Server...
+2025-10-21T15:52:59: 2025/10/21 15:52:59 ✅ Database connected successfully
+2025-10-21T15:52:59: 2025/10/21 15:52:59 Field mappings loaded successfully. 305 models found.
+2025-10-21T15:52:59: 2025/10/21 15:52:59 ✅ Model mappings loaded successfully
+2025-10-21T15:52:59: 2025/10/21 15:52:59 🌐 Server starting on port 8080
+2025-10-21T15:52:59: 2025/10/21 15:52:59 📚 API Documentation:
+2025-10-21T15:52:59: 2025/10/21 15:52:59    GET  /health              - Health check
+2025-10-21T15:52:59: 2025/10/21 15:52:59    GET  /api/v1/models       - List all models
+2025-10-21T15:52:59: 2025/10/21 15:52:59    GET  /api/v1/model/:name  - Get model info
+2025-10-21T15:52:59: 2025/10/21 15:52:59    POST /api/v1/find         - Find records (READ)
+2025-10-21T15:52:59: 2025/10/21 15:52:59    POST /api/v1/create       - Create record (CREATE)
+2025-10-21T15:52:59: 2025/10/21 15:52:59    POST /api/v1/update       - Update record (UPDATE)
+2025-10-21T15:52:59: 2025/10/21 15:52:59    POST /api/v1/delete       - Delete record (DELETE)
+2025-10-21T15:52:59: 2025/10/21 15:52:59 
+2025-10-21T15:52:59: 2025/10/21 15:52:59 ✨ Server is ready at http://localhost:8080
+2025-10-21T15:52:59: [GIN-debug] [ERROR] listen tcp :8080: bind: address already in use
+2025-10-21T15:52:59: 2025/10/21 15:52:59 ❌ Failed to start server: listen tcp :8080: bind: address already in use
+2025-10-21T15:53:19: 2025/10/21 15:53:19 🚀 Starting SQL Connector API Server...
+2025-10-21T15:53:19: 2025/10/21 15:53:19 ✅ Database connected successfully
+2025-10-21T15:53:19: 2025/10/21 15:53:19 Field mappings loaded successfully. 305 models found.
+2025-10-21T15:53:19: 2025/10/21 15:53:19 ✅ Model mappings loaded successfully
+2025-10-21T15:53:19: 2025/10/21 15:53:19 🌐 Server starting on port 8080
+2025-10-21T15:53:19: 2025/10/21 15:53:19 📚 API Documentation:
+2025-10-21T15:53:19: 2025/10/21 15:53:19    GET  /health              - Health check
+2025-10-21T15:53:19: 2025/10/21 15:53:19    GET  /api/v1/models       - List all models
+2025-10-21T15:53:19: 2025/10/21 15:53:19    GET  /api/v1/model/:name  - Get model info
+2025-10-21T15:53:19: 2025/10/21 15:53:19    POST /api/v1/find         - Find records (READ)
+2025-10-21T15:53:19: 2025/10/21 15:53:19    POST /api/v1/create       - Create record (CREATE)
+2025-10-21T15:53:19: 2025/10/21 15:53:19    POST /api/v1/update       - Update record (UPDATE)
+2025-10-21T15:53:19: 2025/10/21 15:53:19    POST /api/v1/delete       - Delete record (DELETE)
+2025-10-21T15:53:19: 2025/10/21 15:53:19 
+2025-10-21T15:53:19: 2025/10/21 15:53:19 ✨ Server is ready at http://localhost:8080
+2025-10-21T15:54:10: 2025/10/21 15:54:10 Executing query: SELECT * FROM mk33x3ddgnn56vwj WHERE  with params: []
+2025-10-21T15:54:10: 2025/10/21 15:54:10 Error finding record: pq: syntax error at end of input
+2025-10-21T15:54:16: 2025/10/21 15:54:16 Executing query: SELECT * FROM mk33x3ddgnn56vwj WHERE vgnqgfulk7dh2pif = $1 with params: [map[$ne:<nil>]]
+2025-10-21T15:54:16: 2025/10/21 15:54:16 Error finding record: sql: converting argument $1 type: unsupported type map[string]interface {}, a map
+2025-10-21T16:20:17: 2025/10/21 16:20:17 Executing query: INSERT INTO mwdlktagapxvorfa (faoyvd25lzzsxdju, vlcawvdzjjzt2nhb, vzsvo44p3ocglqmw, vacjv477l6yqnbu2, vkav3sybbp6j4xoz) VALUES ($1, $2, $3, $4, $5) with params: [Sample data for testing enterprise-123 Test Label Created via PM2 managed backend Test Record 001]
+2025-10-21T16:20:17: 2025/10/21 16:20:17 Error creating record: pq: null value in column "xi" violates not-null constraint
+2025-10-21T16:20:25: 2025/10/21 16:20:25 Executing query: SELECT * FROM mwdlktagapxvorfa WHERE vkav3sybbp6j4xoz = $1 with params: [Test Record 001]
+2025-10-21T16:20:25: 2025/10/21 16:20:25 Records retrieved successfully.
+2025-10-21T16:28:44: 2025/10/21 16:28:44 🚀 Starting SQL Connector API Server...
+2025-10-21T16:28:44: 2025/10/21 16:28:44 ✅ Database connected successfully
+2025-10-21T16:28:44: 2025/10/21 16:28:44 Field mappings loaded successfully. 305 models found.
+2025-10-21T16:28:44: 2025/10/21 16:28:44 ✅ Model mappings loaded successfully
+2025-10-21T16:28:44: 2025/10/21 16:28:44 🌐 Server starting on port 8080
+2025-10-21T16:28:44: 2025/10/21 16:28:44 📚 API Documentation:
+2025-10-21T16:28:44: 2025/10/21 16:28:44    GET  /health              - Health check
+2025-10-21T16:28:44: 2025/10/21 16:28:44    GET  /api/v1/models       - List all models
+2025-10-21T16:28:44: 2025/10/21 16:28:44    GET  /api/v1/model/:name  - Get model info
+2025-10-21T16:28:44: 2025/10/21 16:28:44    POST /api/v1/find         - Find records (READ)
+2025-10-21T16:28:44: 2025/10/21 16:28:44    POST /api/v1/create       - Create record (CREATE)
+2025-10-21T16:28:44: 2025/10/21 16:28:44    POST /api/v1/update       - Update record (UPDATE)
+2025-10-21T16:28:44: 2025/10/21 16:28:44    POST /api/v1/delete       - Delete record (DELETE)
+2025-10-21T16:28:44: 2025/10/21 16:28:44 
+2025-10-21T16:28:44: 2025/10/21 16:28:44 ✨ Server is ready at http://localhost:8080
+2025-10-21T16:29:49: 2025/10/21 16:29:49 Executing query: INSERT INTO mwdlktagapxvorfa (id, vkav3sybbp6j4xoz, faoyvd25lzzsxdju, vlcawvdzjjzt2nhb, vzsvo44p3ocglqmw, vacjv477l6yqnbu2) VALUES ($1, $2, $3, $4, $5, $6) with params: [test-001 Test Record 001 Sample data for testing enterprise-123 Test Label Created via PM2 managed backend]
+2025-10-21T16:29:49: 2025/10/21 16:29:49 Error creating record: pq: column "id" of relation "mwdlktagapxvorfa" does not exist
+2025-10-21T16:30:45: 2025/10/21 16:30:45 🚀 Starting SQL Connector API Server...
+2025-10-21T16:30:45: 2025/10/21 16:30:45 ✅ Database connected successfully
+2025-10-21T16:30:45: 2025/10/21 16:30:45 Field mappings loaded successfully. 305 models found.
+2025-10-21T16:30:45: 2025/10/21 16:30:45 ✅ Model mappings loaded successfully
+2025-10-21T16:30:45: 2025/10/21 16:30:45 🌐 Server starting on port 8080
+2025-10-21T16:30:45: 2025/10/21 16:30:45 📚 API Documentation:
+2025-10-21T16:30:45: 2025/10/21 16:30:45    GET  /health              - Health check
+2025-10-21T16:30:45: 2025/10/21 16:30:45    GET  /api/v1/models       - List all models
+2025-10-21T16:30:45: 2025/10/21 16:30:45    GET  /api/v1/model/:name  - Get model info
+2025-10-21T16:30:45: 2025/10/21 16:30:45    POST /api/v1/find         - Find records (READ)
+2025-10-21T16:30:45: 2025/10/21 16:30:45    POST /api/v1/create       - Create record (CREATE)
+2025-10-21T16:30:45: 2025/10/21 16:30:45    POST /api/v1/update       - Update record (UPDATE)
+2025-10-21T16:30:45: 2025/10/21 16:30:45    POST /api/v1/delete       - Delete record (DELETE)
+2025-10-21T16:30:45: 2025/10/21 16:30:45 
+2025-10-21T16:30:45: 2025/10/21 16:30:45 ✨ Server is ready at http://localhost:8080
+2025-10-21T16:30:58: 2025/10/21 16:30:58 Executing query: INSERT INTO mwdlktagapxvorfa (faoyvd25lzzsxdju, vlcawvdzjjzt2nhb, vzsvo44p3ocglqmw, vacjv477l6yqnbu2, xi, vkav3sybbp6j4xoz) VALUES ($1, $2, $3, $4, $5, $6) with params: [Sample data for testing enterprise-123 Test Label 1 Created via PM2 managed backend - Test 1 test-001 Test Record 001]
+2025-10-21T16:30:58: 2025/10/21 16:30:58 Record created successfully.
+2025-10-21T16:31:06: 2025/10/21 16:31:06 Executing query: INSERT INTO mwdlktagapxvorfa (vkav3sybbp6j4xoz, faoyvd25lzzsxdju, vlcawvdzjjzt2nhb, vzsvo44p3ocglqmw, vacjv477l6yqnbu2, xi) VALUES ($1, $2, $3, $4, $5, $6) with params: [Test Record 002 Another test record enterprise-123 Test Label 2 Created via PM2 managed backend - Test 2 test-002]
+2025-10-21T16:31:06: 2025/10/21 16:31:06 Record created successfully.
+2025-10-21T16:31:14: 2025/10/21 16:31:14 Executing query: INSERT INTO mwdlktagapxvorfa (vacjv477l6yqnbu2, xi, vkav3sybbp6j4xoz, faoyvd25lzzsxdju, vlcawvdzjjzt2nhb, vzsvo44p3ocglqmw) VALUES ($1, $2, $3, $4, $5, $6) with params: [Created via PM2 managed backend - Test 3 test-003 Different Name Third test record enterprise-456 Test Label 3]
+2025-10-21T16:31:14: 2025/10/21 16:31:14 Record created successfully.
+2025-10-21T16:31:21: 2025/10/21 16:31:21 Executing query: SELECT * FROM mwdlktagapxvorfa WHERE vlcawvdzjjzt2nhb = $1 with params: [enterprise-123]
+2025-10-21T16:31:21: 2025/10/21 16:31:21 Records retrieved successfully.
+2025-10-21T16:31:31: 2025/10/21 16:31:31 Executing query: SELECT * FROM mwdlktagapxvorfa WHERE xi = $1 with params: [test-001]
+2025-10-21T16:31:31: 2025/10/21 16:31:31 Records retrieved successfully.
+2025-10-21T16:31:39: 2025/10/21 16:31:39 Executing query: UPDATE mwdlktagapxvorfa SET vzsvo44p3ocglqmw = $1, vacjv477l6yqnbu2 = $2, vkav3sybbp6j4xoz = $3 WHERE xi = $4 with params: [Updated Label This record has been updated! Test Record 001 UPDATED test-001]
+2025-10-21T16:31:39: 2025/10/21 16:31:39 Updated 1 record(s)
+2025-10-21T16:31:46: 2025/10/21 16:31:46 Executing query: SELECT * FROM mwdlktagapxvorfa WHERE xi = $1 with params: [test-001]
+2025-10-21T16:31:46: 2025/10/21 16:31:46 Records retrieved successfully.
+2025-10-21T16:31:52: 2025/10/21 16:31:52 Executing query: DELETE FROM mwdlktagapxvorfa WHERE xi = $1 with params: [test-003]
+2025-10-21T16:31:52: 2025/10/21 16:31:52 Deleted 1 record(s)
+2025-10-21T16:31:59: 2025/10/21 16:31:59 Executing query: SELECT * FROM mwdlktagapxvorfa WHERE xi = $1 with params: [test-003]
+2025-10-21T16:31:59: 2025/10/21 16:31:59 Records retrieved successfully.
+2025-10-21T16:32:07: 2025/10/21 16:32:07 Executing query: SELECT * FROM mwdlktagapxvorfa WHERE vkav3sybbp6j4xoz = $1 with params: [Test Record 00]
+2025-10-21T16:32:07: 2025/10/21 16:32:07 Records retrieved successfully.
+2025-10-21T16:32:15: 2025/10/21 16:32:15 Executing query: SELECT * FROM mwdlktagapxvorfa WHERE vlcawvdzjjzt2nhb = $1 with params: [enterprise-123]
+2025-10-21T16:32:15: 2025/10/21 16:32:15 Records retrieved successfully.
+2025-10-21T16:36:28: 2025/10/21 16:36:28 Executing query: SELECT * FROM mwdlktagapxvorfa WHERE xi = $1 with params: [test-003]
+2025-10-21T16:36:28: 2025/10/21 16:36:28 Records retrieved successfully.

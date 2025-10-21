@@ -40,6 +40,7 @@ foreach(key: var $key, value: var $value, in:, from: $model):
       $modelMap.name.($key) = $name
     if (useof $detailMap.($name) == undefined):
       $detailMap.($name).model_id = $key
+      $detailMap.($name).attribute_list.id = 'xi'
 
     if ($list.valueby(3, 'none') == 'owner'):
       $modelNameList.($name).owner = true
@@ -65,5 +66,5 @@ foreach(key: var $key, value: var $value, in:, from: $model):
 foreach(value: var $ent, in: Ent, from: $entList):
   $modelMap.ent_map.($ent.orgId) = $ent.id
 
-$$.mlresult.Hashmap = $modelMap
+# $$.mlresult.Hashmap = $modelMap
 $$.mlresult.Details = $detailMap

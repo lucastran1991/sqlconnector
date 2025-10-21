@@ -1,0 +1,379 @@
+2025-10-21T15:52:58: Successfully connected to Postgres!
+2025-10-21T15:52:58: [GIN-debug] [WARNING] Creating an Engine instance with the Logger and Recovery middleware already attached.
+2025-10-21T15:52:58: 
+2025-10-21T15:52:58: [GIN-debug] [WARNING] Running in "debug" mode. Switch to "release" mode in production.
+2025-10-21T15:52:58:  - using env:	export GIN_MODE=release
+2025-10-21T15:52:58:  - using code:	gin.SetMode(gin.ReleaseMode)
+2025-10-21T15:52:58: 
+2025-10-21T15:52:58: [GIN-debug] GET    /health                   --> sqlconnector/internal/api.(*Handler).HealthCheck-fm (5 handlers)
+2025-10-21T15:52:58: [GIN-debug] GET    /api/v1/models            --> sqlconnector/internal/api.(*Handler).ListModels-fm (5 handlers)
+2025-10-21T15:52:58: [GIN-debug] GET    /api/v1/model/:model      --> sqlconnector/internal/api.(*Handler).GetModelInfo-fm (5 handlers)
+2025-10-21T15:52:58: [GIN-debug] POST   /api/v1/find              --> sqlconnector/internal/api.(*Handler).Find-fm (5 handlers)
+2025-10-21T15:52:58: [GIN-debug] POST   /api/v1/create            --> sqlconnector/internal/api.(*Handler).Create-fm (5 handlers)
+2025-10-21T15:52:58: [GIN-debug] POST   /api/v1/update            --> sqlconnector/internal/api.(*Handler).Update-fm (5 handlers)
+2025-10-21T15:52:58: [GIN-debug] POST   /api/v1/delete            --> sqlconnector/internal/api.(*Handler).Delete-fm (5 handlers)
+2025-10-21T15:52:58: [GIN-debug] [WARNING] You trusted all proxies, this is NOT safe. We recommend you to set a value.
+2025-10-21T15:52:58: Please check https://github.com/gin-gonic/gin/blob/master/docs/doc.md#dont-trust-all-proxies for details.
+2025-10-21T15:52:58: [GIN-debug] Listening and serving HTTP on :8080
+2025-10-21T15:52:58: Successfully connected to Postgres!
+2025-10-21T15:52:58: [GIN-debug] [WARNING] Creating an Engine instance with the Logger and Recovery middleware already attached.
+2025-10-21T15:52:58: 
+2025-10-21T15:52:58: [GIN-debug] [WARNING] Running in "debug" mode. Switch to "release" mode in production.
+2025-10-21T15:52:58:  - using env:	export GIN_MODE=release
+2025-10-21T15:52:58:  - using code:	gin.SetMode(gin.ReleaseMode)
+2025-10-21T15:52:58: 
+2025-10-21T15:52:58: [GIN-debug] GET    /health                   --> sqlconnector/internal/api.(*Handler).HealthCheck-fm (5 handlers)
+2025-10-21T15:52:58: [GIN-debug] GET    /api/v1/models            --> sqlconnector/internal/api.(*Handler).ListModels-fm (5 handlers)
+2025-10-21T15:52:58: [GIN-debug] GET    /api/v1/model/:model      --> sqlconnector/internal/api.(*Handler).GetModelInfo-fm (5 handlers)
+2025-10-21T15:52:58: [GIN-debug] POST   /api/v1/find              --> sqlconnector/internal/api.(*Handler).Find-fm (5 handlers)
+2025-10-21T15:52:58: [GIN-debug] POST   /api/v1/create            --> sqlconnector/internal/api.(*Handler).Create-fm (5 handlers)
+2025-10-21T15:52:58: [GIN-debug] POST   /api/v1/update            --> sqlconnector/internal/api.(*Handler).Update-fm (5 handlers)
+2025-10-21T15:52:58: [GIN-debug] POST   /api/v1/delete            --> sqlconnector/internal/api.(*Handler).Delete-fm (5 handlers)
+2025-10-21T15:52:58: [GIN-debug] [WARNING] You trusted all proxies, this is NOT safe. We recommend you to set a value.
+2025-10-21T15:52:58: Please check https://github.com/gin-gonic/gin/blob/master/docs/doc.md#dont-trust-all-proxies for details.
+2025-10-21T15:52:58: [GIN-debug] Listening and serving HTTP on :8080
+2025-10-21T15:52:58: Successfully connected to Postgres!
+2025-10-21T15:52:58: [GIN-debug] [WARNING] Creating an Engine instance with the Logger and Recovery middleware already attached.
+2025-10-21T15:52:58: 
+2025-10-21T15:52:58: [GIN-debug] [WARNING] Running in "debug" mode. Switch to "release" mode in production.
+2025-10-21T15:52:58:  - using env:	export GIN_MODE=release
+2025-10-21T15:52:58:  - using code:	gin.SetMode(gin.ReleaseMode)
+2025-10-21T15:52:58: 
+2025-10-21T15:52:58: [GIN-debug] GET    /health                   --> sqlconnector/internal/api.(*Handler).HealthCheck-fm (5 handlers)
+2025-10-21T15:52:58: [GIN-debug] GET    /api/v1/models            --> sqlconnector/internal/api.(*Handler).ListModels-fm (5 handlers)
+2025-10-21T15:52:58: [GIN-debug] GET    /api/v1/model/:model      --> sqlconnector/internal/api.(*Handler).GetModelInfo-fm (5 handlers)
+2025-10-21T15:52:58: [GIN-debug] POST   /api/v1/find              --> sqlconnector/internal/api.(*Handler).Find-fm (5 handlers)
+2025-10-21T15:52:58: [GIN-debug] POST   /api/v1/create            --> sqlconnector/internal/api.(*Handler).Create-fm (5 handlers)
+2025-10-21T15:52:58: [GIN-debug] POST   /api/v1/update            --> sqlconnector/internal/api.(*Handler).Update-fm (5 handlers)
+2025-10-21T15:52:58: [GIN-debug] POST   /api/v1/delete            --> sqlconnector/internal/api.(*Handler).Delete-fm (5 handlers)
+2025-10-21T15:52:58: [GIN-debug] [WARNING] You trusted all proxies, this is NOT safe. We recommend you to set a value.
+2025-10-21T15:52:58: Please check https://github.com/gin-gonic/gin/blob/master/docs/doc.md#dont-trust-all-proxies for details.
+2025-10-21T15:52:58: [GIN-debug] Listening and serving HTTP on :8080
+2025-10-21T15:52:59: Successfully connected to Postgres!
+2025-10-21T15:52:59: [GIN-debug] [WARNING] Creating an Engine instance with the Logger and Recovery middleware already attached.
+2025-10-21T15:52:59: 
+2025-10-21T15:52:59: [GIN-debug] [WARNING] Running in "debug" mode. Switch to "release" mode in production.
+2025-10-21T15:52:59:  - using env:	export GIN_MODE=release
+2025-10-21T15:52:59:  - using code:	gin.SetMode(gin.ReleaseMode)
+2025-10-21T15:52:59: 
+2025-10-21T15:52:59: [GIN-debug] GET    /health                   --> sqlconnector/internal/api.(*Handler).HealthCheck-fm (5 handlers)
+2025-10-21T15:52:59: [GIN-debug] GET    /api/v1/models            --> sqlconnector/internal/api.(*Handler).ListModels-fm (5 handlers)
+2025-10-21T15:52:59: [GIN-debug] GET    /api/v1/model/:model      --> sqlconnector/internal/api.(*Handler).GetModelInfo-fm (5 handlers)
+2025-10-21T15:52:59: [GIN-debug] POST   /api/v1/find              --> sqlconnector/internal/api.(*Handler).Find-fm (5 handlers)
+2025-10-21T15:52:59: [GIN-debug] POST   /api/v1/create            --> sqlconnector/internal/api.(*Handler).Create-fm (5 handlers)
+2025-10-21T15:52:59: [GIN-debug] POST   /api/v1/update            --> sqlconnector/internal/api.(*Handler).Update-fm (5 handlers)
+2025-10-21T15:52:59: [GIN-debug] POST   /api/v1/delete            --> sqlconnector/internal/api.(*Handler).Delete-fm (5 handlers)
+2025-10-21T15:52:59: [GIN-debug] [WARNING] You trusted all proxies, this is NOT safe. We recommend you to set a value.
+2025-10-21T15:52:59: Please check https://github.com/gin-gonic/gin/blob/master/docs/doc.md#dont-trust-all-proxies for details.
+2025-10-21T15:52:59: [GIN-debug] Listening and serving HTTP on :8080
+2025-10-21T15:52:59: Successfully connected to Postgres!
+2025-10-21T15:52:59: [GIN-debug] [WARNING] Creating an Engine instance with the Logger and Recovery middleware already attached.
+2025-10-21T15:52:59: 
+2025-10-21T15:52:59: [GIN-debug] [WARNING] Running in "debug" mode. Switch to "release" mode in production.
+2025-10-21T15:52:59:  - using env:	export GIN_MODE=release
+2025-10-21T15:52:59:  - using code:	gin.SetMode(gin.ReleaseMode)
+2025-10-21T15:52:59: 
+2025-10-21T15:52:59: [GIN-debug] GET    /health                   --> sqlconnector/internal/api.(*Handler).HealthCheck-fm (5 handlers)
+2025-10-21T15:52:59: [GIN-debug] GET    /api/v1/models            --> sqlconnector/internal/api.(*Handler).ListModels-fm (5 handlers)
+2025-10-21T15:52:59: [GIN-debug] GET    /api/v1/model/:model      --> sqlconnector/internal/api.(*Handler).GetModelInfo-fm (5 handlers)
+2025-10-21T15:52:59: [GIN-debug] POST   /api/v1/find              --> sqlconnector/internal/api.(*Handler).Find-fm (5 handlers)
+2025-10-21T15:52:59: [GIN-debug] POST   /api/v1/create            --> sqlconnector/internal/api.(*Handler).Create-fm (5 handlers)
+2025-10-21T15:52:59: [GIN-debug] POST   /api/v1/update            --> sqlconnector/internal/api.(*Handler).Update-fm (5 handlers)
+2025-10-21T15:52:59: [GIN-debug] POST   /api/v1/delete            --> sqlconnector/internal/api.(*Handler).Delete-fm (5 handlers)
+2025-10-21T15:52:59: [GIN-debug] [WARNING] You trusted all proxies, this is NOT safe. We recommend you to set a value.
+2025-10-21T15:52:59: Please check https://github.com/gin-gonic/gin/blob/master/docs/doc.md#dont-trust-all-proxies for details.
+2025-10-21T15:52:59: [GIN-debug] Listening and serving HTTP on :8080
+2025-10-21T15:52:59: Successfully connected to Postgres!
+2025-10-21T15:52:59: [GIN-debug] [WARNING] Creating an Engine instance with the Logger and Recovery middleware already attached.
+2025-10-21T15:52:59: 
+2025-10-21T15:52:59: [GIN-debug] [WARNING] Running in "debug" mode. Switch to "release" mode in production.
+2025-10-21T15:52:59:  - using env:	export GIN_MODE=release
+2025-10-21T15:52:59:  - using code:	gin.SetMode(gin.ReleaseMode)
+2025-10-21T15:52:59: 
+2025-10-21T15:52:59: [GIN-debug] GET    /health                   --> sqlconnector/internal/api.(*Handler).HealthCheck-fm (5 handlers)
+2025-10-21T15:52:59: [GIN-debug] GET    /api/v1/models            --> sqlconnector/internal/api.(*Handler).ListModels-fm (5 handlers)
+2025-10-21T15:52:59: [GIN-debug] GET    /api/v1/model/:model      --> sqlconnector/internal/api.(*Handler).GetModelInfo-fm (5 handlers)
+2025-10-21T15:52:59: [GIN-debug] POST   /api/v1/find              --> sqlconnector/internal/api.(*Handler).Find-fm (5 handlers)
+2025-10-21T15:52:59: [GIN-debug] POST   /api/v1/create            --> sqlconnector/internal/api.(*Handler).Create-fm (5 handlers)
+2025-10-21T15:52:59: [GIN-debug] POST   /api/v1/update            --> sqlconnector/internal/api.(*Handler).Update-fm (5 handlers)
+2025-10-21T15:52:59: [GIN-debug] POST   /api/v1/delete            --> sqlconnector/internal/api.(*Handler).Delete-fm (5 handlers)
+2025-10-21T15:52:59: [GIN-debug] [WARNING] You trusted all proxies, this is NOT safe. We recommend you to set a value.
+2025-10-21T15:52:59: Please check https://github.com/gin-gonic/gin/blob/master/docs/doc.md#dont-trust-all-proxies for details.
+2025-10-21T15:52:59: [GIN-debug] Listening and serving HTTP on :8080
+2025-10-21T15:52:59: Successfully connected to Postgres!
+2025-10-21T15:52:59: [GIN-debug] [WARNING] Creating an Engine instance with the Logger and Recovery middleware already attached.
+2025-10-21T15:52:59: 
+2025-10-21T15:52:59: [GIN-debug] [WARNING] Running in "debug" mode. Switch to "release" mode in production.
+2025-10-21T15:52:59:  - using env:	export GIN_MODE=release
+2025-10-21T15:52:59:  - using code:	gin.SetMode(gin.ReleaseMode)
+2025-10-21T15:52:59: 
+2025-10-21T15:52:59: [GIN-debug] GET    /health                   --> sqlconnector/internal/api.(*Handler).HealthCheck-fm (5 handlers)
+2025-10-21T15:52:59: [GIN-debug] GET    /api/v1/models            --> sqlconnector/internal/api.(*Handler).ListModels-fm (5 handlers)
+2025-10-21T15:52:59: [GIN-debug] GET    /api/v1/model/:model      --> sqlconnector/internal/api.(*Handler).GetModelInfo-fm (5 handlers)
+2025-10-21T15:52:59: [GIN-debug] POST   /api/v1/find              --> sqlconnector/internal/api.(*Handler).Find-fm (5 handlers)
+2025-10-21T15:52:59: [GIN-debug] POST   /api/v1/create            --> sqlconnector/internal/api.(*Handler).Create-fm (5 handlers)
+2025-10-21T15:52:59: [GIN-debug] POST   /api/v1/update            --> sqlconnector/internal/api.(*Handler).Update-fm (5 handlers)
+2025-10-21T15:52:59: [GIN-debug] POST   /api/v1/delete            --> sqlconnector/internal/api.(*Handler).Delete-fm (5 handlers)
+2025-10-21T15:52:59: [GIN-debug] [WARNING] You trusted all proxies, this is NOT safe. We recommend you to set a value.
+2025-10-21T15:52:59: Please check https://github.com/gin-gonic/gin/blob/master/docs/doc.md#dont-trust-all-proxies for details.
+2025-10-21T15:52:59: [GIN-debug] Listening and serving HTTP on :8080
+2025-10-21T15:52:59: Successfully connected to Postgres!
+2025-10-21T15:52:59: [GIN-debug] [WARNING] Creating an Engine instance with the Logger and Recovery middleware already attached.
+2025-10-21T15:52:59: 
+2025-10-21T15:52:59: [GIN-debug] [WARNING] Running in "debug" mode. Switch to "release" mode in production.
+2025-10-21T15:52:59:  - using env:	export GIN_MODE=release
+2025-10-21T15:52:59:  - using code:	gin.SetMode(gin.ReleaseMode)
+2025-10-21T15:52:59: 
+2025-10-21T15:52:59: [GIN-debug] GET    /health                   --> sqlconnector/internal/api.(*Handler).HealthCheck-fm (5 handlers)
+2025-10-21T15:52:59: [GIN-debug] GET    /api/v1/models            --> sqlconnector/internal/api.(*Handler).ListModels-fm (5 handlers)
+2025-10-21T15:52:59: [GIN-debug] GET    /api/v1/model/:model      --> sqlconnector/internal/api.(*Handler).GetModelInfo-fm (5 handlers)
+2025-10-21T15:52:59: [GIN-debug] POST   /api/v1/find              --> sqlconnector/internal/api.(*Handler).Find-fm (5 handlers)
+2025-10-21T15:52:59: [GIN-debug] POST   /api/v1/create            --> sqlconnector/internal/api.(*Handler).Create-fm (5 handlers)
+2025-10-21T15:52:59: [GIN-debug] POST   /api/v1/update            --> sqlconnector/internal/api.(*Handler).Update-fm (5 handlers)
+2025-10-21T15:52:59: [GIN-debug] POST   /api/v1/delete            --> sqlconnector/internal/api.(*Handler).Delete-fm (5 handlers)
+2025-10-21T15:52:59: [GIN-debug] [WARNING] You trusted all proxies, this is NOT safe. We recommend you to set a value.
+2025-10-21T15:52:59: Please check https://github.com/gin-gonic/gin/blob/master/docs/doc.md#dont-trust-all-proxies for details.
+2025-10-21T15:52:59: [GIN-debug] Listening and serving HTTP on :8080
+2025-10-21T15:52:59: Successfully connected to Postgres!
+2025-10-21T15:52:59: [GIN-debug] [WARNING] Creating an Engine instance with the Logger and Recovery middleware already attached.
+2025-10-21T15:52:59: 
+2025-10-21T15:52:59: [GIN-debug] [WARNING] Running in "debug" mode. Switch to "release" mode in production.
+2025-10-21T15:52:59:  - using env:	export GIN_MODE=release
+2025-10-21T15:52:59:  - using code:	gin.SetMode(gin.ReleaseMode)
+2025-10-21T15:52:59: 
+2025-10-21T15:52:59: [GIN-debug] GET    /health                   --> sqlconnector/internal/api.(*Handler).HealthCheck-fm (5 handlers)
+2025-10-21T15:52:59: [GIN-debug] GET    /api/v1/models            --> sqlconnector/internal/api.(*Handler).ListModels-fm (5 handlers)
+2025-10-21T15:52:59: [GIN-debug] GET    /api/v1/model/:model      --> sqlconnector/internal/api.(*Handler).GetModelInfo-fm (5 handlers)
+2025-10-21T15:52:59: [GIN-debug] POST   /api/v1/find              --> sqlconnector/internal/api.(*Handler).Find-fm (5 handlers)
+2025-10-21T15:52:59: [GIN-debug] POST   /api/v1/create            --> sqlconnector/internal/api.(*Handler).Create-fm (5 handlers)
+2025-10-21T15:52:59: [GIN-debug] POST   /api/v1/update            --> sqlconnector/internal/api.(*Handler).Update-fm (5 handlers)
+2025-10-21T15:52:59: [GIN-debug] POST   /api/v1/delete            --> sqlconnector/internal/api.(*Handler).Delete-fm (5 handlers)
+2025-10-21T15:52:59: [GIN-debug] [WARNING] You trusted all proxies, this is NOT safe. We recommend you to set a value.
+2025-10-21T15:52:59: Please check https://github.com/gin-gonic/gin/blob/master/docs/doc.md#dont-trust-all-proxies for details.
+2025-10-21T15:52:59: [GIN-debug] Listening and serving HTTP on :8080
+2025-10-21T15:52:59: Successfully connected to Postgres!
+2025-10-21T15:52:59: [GIN-debug] [WARNING] Creating an Engine instance with the Logger and Recovery middleware already attached.
+2025-10-21T15:52:59: 
+2025-10-21T15:52:59: [GIN-debug] [WARNING] Running in "debug" mode. Switch to "release" mode in production.
+2025-10-21T15:52:59:  - using env:	export GIN_MODE=release
+2025-10-21T15:52:59:  - using code:	gin.SetMode(gin.ReleaseMode)
+2025-10-21T15:52:59: 
+2025-10-21T15:52:59: [GIN-debug] GET    /health                   --> sqlconnector/internal/api.(*Handler).HealthCheck-fm (5 handlers)
+2025-10-21T15:52:59: [GIN-debug] GET    /api/v1/models            --> sqlconnector/internal/api.(*Handler).ListModels-fm (5 handlers)
+2025-10-21T15:52:59: [GIN-debug] GET    /api/v1/model/:model      --> sqlconnector/internal/api.(*Handler).GetModelInfo-fm (5 handlers)
+2025-10-21T15:52:59: [GIN-debug] POST   /api/v1/find              --> sqlconnector/internal/api.(*Handler).Find-fm (5 handlers)
+2025-10-21T15:52:59: [GIN-debug] POST   /api/v1/create            --> sqlconnector/internal/api.(*Handler).Create-fm (5 handlers)
+2025-10-21T15:52:59: [GIN-debug] POST   /api/v1/update            --> sqlconnector/internal/api.(*Handler).Update-fm (5 handlers)
+2025-10-21T15:52:59: [GIN-debug] POST   /api/v1/delete            --> sqlconnector/internal/api.(*Handler).Delete-fm (5 handlers)
+2025-10-21T15:52:59: [GIN-debug] [WARNING] You trusted all proxies, this is NOT safe. We recommend you to set a value.
+2025-10-21T15:52:59: Please check https://github.com/gin-gonic/gin/blob/master/docs/doc.md#dont-trust-all-proxies for details.
+2025-10-21T15:52:59: [GIN-debug] Listening and serving HTTP on :8080
+2025-10-21T15:52:59: Successfully connected to Postgres!
+2025-10-21T15:52:59: [GIN-debug] [WARNING] Creating an Engine instance with the Logger and Recovery middleware already attached.
+2025-10-21T15:52:59: 
+2025-10-21T15:52:59: [GIN-debug] [WARNING] Running in "debug" mode. Switch to "release" mode in production.
+2025-10-21T15:52:59:  - using env:	export GIN_MODE=release
+2025-10-21T15:52:59:  - using code:	gin.SetMode(gin.ReleaseMode)
+2025-10-21T15:52:59: 
+2025-10-21T15:52:59: [GIN-debug] GET    /health                   --> sqlconnector/internal/api.(*Handler).HealthCheck-fm (5 handlers)
+2025-10-21T15:52:59: [GIN-debug] GET    /api/v1/models            --> sqlconnector/internal/api.(*Handler).ListModels-fm (5 handlers)
+2025-10-21T15:52:59: [GIN-debug] GET    /api/v1/model/:model      --> sqlconnector/internal/api.(*Handler).GetModelInfo-fm (5 handlers)
+2025-10-21T15:52:59: [GIN-debug] POST   /api/v1/find              --> sqlconnector/internal/api.(*Handler).Find-fm (5 handlers)
+2025-10-21T15:52:59: [GIN-debug] POST   /api/v1/create            --> sqlconnector/internal/api.(*Handler).Create-fm (5 handlers)
+2025-10-21T15:52:59: [GIN-debug] POST   /api/v1/update            --> sqlconnector/internal/api.(*Handler).Update-fm (5 handlers)
+2025-10-21T15:52:59: [GIN-debug] POST   /api/v1/delete            --> sqlconnector/internal/api.(*Handler).Delete-fm (5 handlers)
+2025-10-21T15:52:59: [GIN-debug] [WARNING] You trusted all proxies, this is NOT safe. We recommend you to set a value.
+2025-10-21T15:52:59: Please check https://github.com/gin-gonic/gin/blob/master/docs/doc.md#dont-trust-all-proxies for details.
+2025-10-21T15:52:59: [GIN-debug] Listening and serving HTTP on :8080
+2025-10-21T15:52:59: Successfully connected to Postgres!
+2025-10-21T15:52:59: [GIN-debug] [WARNING] Creating an Engine instance with the Logger and Recovery middleware already attached.
+2025-10-21T15:52:59: 
+2025-10-21T15:52:59: [GIN-debug] [WARNING] Running in "debug" mode. Switch to "release" mode in production.
+2025-10-21T15:52:59:  - using env:	export GIN_MODE=release
+2025-10-21T15:52:59:  - using code:	gin.SetMode(gin.ReleaseMode)
+2025-10-21T15:52:59: 
+2025-10-21T15:52:59: [GIN-debug] GET    /health                   --> sqlconnector/internal/api.(*Handler).HealthCheck-fm (5 handlers)
+2025-10-21T15:52:59: [GIN-debug] GET    /api/v1/models            --> sqlconnector/internal/api.(*Handler).ListModels-fm (5 handlers)
+2025-10-21T15:52:59: [GIN-debug] GET    /api/v1/model/:model      --> sqlconnector/internal/api.(*Handler).GetModelInfo-fm (5 handlers)
+2025-10-21T15:52:59: [GIN-debug] POST   /api/v1/find              --> sqlconnector/internal/api.(*Handler).Find-fm (5 handlers)
+2025-10-21T15:52:59: [GIN-debug] POST   /api/v1/create            --> sqlconnector/internal/api.(*Handler).Create-fm (5 handlers)
+2025-10-21T15:52:59: [GIN-debug] POST   /api/v1/update            --> sqlconnector/internal/api.(*Handler).Update-fm (5 handlers)
+2025-10-21T15:52:59: [GIN-debug] POST   /api/v1/delete            --> sqlconnector/internal/api.(*Handler).Delete-fm (5 handlers)
+2025-10-21T15:52:59: [GIN-debug] [WARNING] You trusted all proxies, this is NOT safe. We recommend you to set a value.
+2025-10-21T15:52:59: Please check https://github.com/gin-gonic/gin/blob/master/docs/doc.md#dont-trust-all-proxies for details.
+2025-10-21T15:52:59: [GIN-debug] Listening and serving HTTP on :8080
+2025-10-21T15:52:59: Successfully connected to Postgres!
+2025-10-21T15:52:59: [GIN-debug] [WARNING] Creating an Engine instance with the Logger and Recovery middleware already attached.
+2025-10-21T15:52:59: 
+2025-10-21T15:52:59: [GIN-debug] [WARNING] Running in "debug" mode. Switch to "release" mode in production.
+2025-10-21T15:52:59:  - using env:	export GIN_MODE=release
+2025-10-21T15:52:59:  - using code:	gin.SetMode(gin.ReleaseMode)
+2025-10-21T15:52:59: 
+2025-10-21T15:52:59: [GIN-debug] GET    /health                   --> sqlconnector/internal/api.(*Handler).HealthCheck-fm (5 handlers)
+2025-10-21T15:52:59: [GIN-debug] GET    /api/v1/models            --> sqlconnector/internal/api.(*Handler).ListModels-fm (5 handlers)
+2025-10-21T15:52:59: [GIN-debug] GET    /api/v1/model/:model      --> sqlconnector/internal/api.(*Handler).GetModelInfo-fm (5 handlers)
+2025-10-21T15:52:59: [GIN-debug] POST   /api/v1/find              --> sqlconnector/internal/api.(*Handler).Find-fm (5 handlers)
+2025-10-21T15:52:59: [GIN-debug] POST   /api/v1/create            --> sqlconnector/internal/api.(*Handler).Create-fm (5 handlers)
+2025-10-21T15:52:59: [GIN-debug] POST   /api/v1/update            --> sqlconnector/internal/api.(*Handler).Update-fm (5 handlers)
+2025-10-21T15:52:59: [GIN-debug] POST   /api/v1/delete            --> sqlconnector/internal/api.(*Handler).Delete-fm (5 handlers)
+2025-10-21T15:52:59: [GIN-debug] [WARNING] You trusted all proxies, this is NOT safe. We recommend you to set a value.
+2025-10-21T15:52:59: Please check https://github.com/gin-gonic/gin/blob/master/docs/doc.md#dont-trust-all-proxies for details.
+2025-10-21T15:52:59: [GIN-debug] Listening and serving HTTP on :8080
+2025-10-21T15:52:59: Successfully connected to Postgres!
+2025-10-21T15:52:59: [GIN-debug] [WARNING] Creating an Engine instance with the Logger and Recovery middleware already attached.
+2025-10-21T15:52:59: 
+2025-10-21T15:52:59: [GIN-debug] [WARNING] Running in "debug" mode. Switch to "release" mode in production.
+2025-10-21T15:52:59:  - using env:	export GIN_MODE=release
+2025-10-21T15:52:59:  - using code:	gin.SetMode(gin.ReleaseMode)
+2025-10-21T15:52:59: 
+2025-10-21T15:52:59: [GIN-debug] GET    /health                   --> sqlconnector/internal/api.(*Handler).HealthCheck-fm (5 handlers)
+2025-10-21T15:52:59: [GIN-debug] GET    /api/v1/models            --> sqlconnector/internal/api.(*Handler).ListModels-fm (5 handlers)
+2025-10-21T15:52:59: [GIN-debug] GET    /api/v1/model/:model      --> sqlconnector/internal/api.(*Handler).GetModelInfo-fm (5 handlers)
+2025-10-21T15:52:59: [GIN-debug] POST   /api/v1/find              --> sqlconnector/internal/api.(*Handler).Find-fm (5 handlers)
+2025-10-21T15:52:59: [GIN-debug] POST   /api/v1/create            --> sqlconnector/internal/api.(*Handler).Create-fm (5 handlers)
+2025-10-21T15:52:59: [GIN-debug] POST   /api/v1/update            --> sqlconnector/internal/api.(*Handler).Update-fm (5 handlers)
+2025-10-21T15:52:59: [GIN-debug] POST   /api/v1/delete            --> sqlconnector/internal/api.(*Handler).Delete-fm (5 handlers)
+2025-10-21T15:52:59: [GIN-debug] [WARNING] You trusted all proxies, this is NOT safe. We recommend you to set a value.
+2025-10-21T15:52:59: Please check https://github.com/gin-gonic/gin/blob/master/docs/doc.md#dont-trust-all-proxies for details.
+2025-10-21T15:52:59: [GIN-debug] Listening and serving HTTP on :8080
+2025-10-21T15:52:59: Successfully connected to Postgres!
+2025-10-21T15:52:59: [GIN-debug] [WARNING] Creating an Engine instance with the Logger and Recovery middleware already attached.
+2025-10-21T15:52:59: 
+2025-10-21T15:52:59: [GIN-debug] [WARNING] Running in "debug" mode. Switch to "release" mode in production.
+2025-10-21T15:52:59:  - using env:	export GIN_MODE=release
+2025-10-21T15:52:59:  - using code:	gin.SetMode(gin.ReleaseMode)
+2025-10-21T15:52:59: 
+2025-10-21T15:52:59: [GIN-debug] GET    /health                   --> sqlconnector/internal/api.(*Handler).HealthCheck-fm (5 handlers)
+2025-10-21T15:52:59: [GIN-debug] GET    /api/v1/models            --> sqlconnector/internal/api.(*Handler).ListModels-fm (5 handlers)
+2025-10-21T15:52:59: [GIN-debug] GET    /api/v1/model/:model      --> sqlconnector/internal/api.(*Handler).GetModelInfo-fm (5 handlers)
+2025-10-21T15:52:59: [GIN-debug] POST   /api/v1/find              --> sqlconnector/internal/api.(*Handler).Find-fm (5 handlers)
+2025-10-21T15:52:59: [GIN-debug] POST   /api/v1/create            --> sqlconnector/internal/api.(*Handler).Create-fm (5 handlers)
+2025-10-21T15:52:59: [GIN-debug] POST   /api/v1/update            --> sqlconnector/internal/api.(*Handler).Update-fm (5 handlers)
+2025-10-21T15:52:59: [GIN-debug] POST   /api/v1/delete            --> sqlconnector/internal/api.(*Handler).Delete-fm (5 handlers)
+2025-10-21T15:52:59: [GIN-debug] [WARNING] You trusted all proxies, this is NOT safe. We recommend you to set a value.
+2025-10-21T15:52:59: Please check https://github.com/gin-gonic/gin/blob/master/docs/doc.md#dont-trust-all-proxies for details.
+2025-10-21T15:52:59: [GIN-debug] Listening and serving HTTP on :8080
+2025-10-21T15:52:59: Successfully connected to Postgres!
+2025-10-21T15:52:59: [GIN-debug] [WARNING] Creating an Engine instance with the Logger and Recovery middleware already attached.
+2025-10-21T15:52:59: 
+2025-10-21T15:52:59: [GIN-debug] [WARNING] Running in "debug" mode. Switch to "release" mode in production.
+2025-10-21T15:52:59:  - using env:	export GIN_MODE=release
+2025-10-21T15:52:59:  - using code:	gin.SetMode(gin.ReleaseMode)
+2025-10-21T15:52:59: 
+2025-10-21T15:52:59: [GIN-debug] GET    /health                   --> sqlconnector/internal/api.(*Handler).HealthCheck-fm (5 handlers)
+2025-10-21T15:52:59: [GIN-debug] GET    /api/v1/models            --> sqlconnector/internal/api.(*Handler).ListModels-fm (5 handlers)
+2025-10-21T15:52:59: [GIN-debug] GET    /api/v1/model/:model      --> sqlconnector/internal/api.(*Handler).GetModelInfo-fm (5 handlers)
+2025-10-21T15:52:59: [GIN-debug] POST   /api/v1/find              --> sqlconnector/internal/api.(*Handler).Find-fm (5 handlers)
+2025-10-21T15:52:59: [GIN-debug] POST   /api/v1/create            --> sqlconnector/internal/api.(*Handler).Create-fm (5 handlers)
+2025-10-21T15:52:59: [GIN-debug] POST   /api/v1/update            --> sqlconnector/internal/api.(*Handler).Update-fm (5 handlers)
+2025-10-21T15:52:59: [GIN-debug] POST   /api/v1/delete            --> sqlconnector/internal/api.(*Handler).Delete-fm (5 handlers)
+2025-10-21T15:52:59: [GIN-debug] [WARNING] You trusted all proxies, this is NOT safe. We recommend you to set a value.
+2025-10-21T15:52:59: Please check https://github.com/gin-gonic/gin/blob/master/docs/doc.md#dont-trust-all-proxies for details.
+2025-10-21T15:52:59: [GIN-debug] Listening and serving HTTP on :8080
+2025-10-21T15:53:19: Successfully connected to Postgres!
+2025-10-21T15:53:19: [GIN-debug] [WARNING] Creating an Engine instance with the Logger and Recovery middleware already attached.
+2025-10-21T15:53:19: 
+2025-10-21T15:53:19: [GIN-debug] [WARNING] Running in "debug" mode. Switch to "release" mode in production.
+2025-10-21T15:53:19:  - using env:	export GIN_MODE=release
+2025-10-21T15:53:19:  - using code:	gin.SetMode(gin.ReleaseMode)
+2025-10-21T15:53:19: 
+2025-10-21T15:53:19: [GIN-debug] GET    /health                   --> sqlconnector/internal/api.(*Handler).HealthCheck-fm (5 handlers)
+2025-10-21T15:53:19: [GIN-debug] GET    /api/v1/models            --> sqlconnector/internal/api.(*Handler).ListModels-fm (5 handlers)
+2025-10-21T15:53:19: [GIN-debug] GET    /api/v1/model/:model      --> sqlconnector/internal/api.(*Handler).GetModelInfo-fm (5 handlers)
+2025-10-21T15:53:19: [GIN-debug] POST   /api/v1/find              --> sqlconnector/internal/api.(*Handler).Find-fm (5 handlers)
+2025-10-21T15:53:19: [GIN-debug] POST   /api/v1/create            --> sqlconnector/internal/api.(*Handler).Create-fm (5 handlers)
+2025-10-21T15:53:19: [GIN-debug] POST   /api/v1/update            --> sqlconnector/internal/api.(*Handler).Update-fm (5 handlers)
+2025-10-21T15:53:19: [GIN-debug] POST   /api/v1/delete            --> sqlconnector/internal/api.(*Handler).Delete-fm (5 handlers)
+2025-10-21T15:53:19: [GIN-debug] [WARNING] You trusted all proxies, this is NOT safe. We recommend you to set a value.
+2025-10-21T15:53:19: Please check https://github.com/gin-gonic/gin/blob/master/docs/doc.md#dont-trust-all-proxies for details.
+2025-10-21T15:53:19: [GIN-debug] Listening and serving HTTP on :8080
+2025-10-21T15:53:31: [2025-10-21 15:53:31] [GET] /health - Status: È - Latency: 1.066041ms
+2025-10-21T15:53:31: [GIN] 2025/10/21 - 15:53:31 | 200 |    1.091709ms |             ::1 | GET      "/health"
+2025-10-21T15:53:37: [2025-10-21 15:53:37] [GET] /api/v1/models - Status: È - Latency: 139.833µs
+2025-10-21T15:53:37: [GIN] 2025/10/21 - 15:53:37 | 200 |     159.125µs |             ::1 | GET      "/api/v1/models"
+2025-10-21T15:53:44: [2025-10-21 15:53:44] [GET] /api/v1/models - Status: È - Latency: 24.333µs
+2025-10-21T15:53:44: [GIN] 2025/10/21 - 15:53:44 | 200 |       40.25µs |             ::1 | GET      "/api/v1/models"
+2025-10-21T15:53:50: [2025-10-21 15:53:50] [GET] /api/v1/models - Status: È - Latency: 26.291µs
+2025-10-21T15:53:50: [GIN] 2025/10/21 - 15:53:50 | 200 |       40.25µs |             ::1 | GET      "/api/v1/models"
+2025-10-21T15:53:56: [2025-10-21 15:53:56] [GET] /api/v1/model/AqueductProject - Status: È - Latency: 34.875µs
+2025-10-21T15:53:56: [GIN] 2025/10/21 - 15:53:56 | 200 |      55.125µs |             ::1 | GET      "/api/v1/model/AqueductProject"
+2025-10-21T15:54:03: [2025-10-21 15:54:03] [POST] /api/v1/find - Status: Ɛ - Latency: 201.917µs
+2025-10-21T15:54:03: [GIN] 2025/10/21 - 15:54:03 | 400 |     217.959µs |             ::1 | POST     "/api/v1/find"
+2025-10-21T15:54:10: [2025-10-21 15:54:10] [POST] /api/v1/find - Status: Ǵ - Latency: 7.607875ms
+2025-10-21T15:54:10: [GIN] 2025/10/21 - 15:54:10 | 500 |     7.61825ms |             ::1 | POST     "/api/v1/find"
+2025-10-21T15:54:16: [2025-10-21 15:54:16] [POST] /api/v1/find - Status: Ǵ - Latency: 96.959µs
+2025-10-21T15:54:16: [GIN] 2025/10/21 - 15:54:16 | 500 |     107.042µs |             ::1 | POST     "/api/v1/find"
+2025-10-21T16:20:06: [2025-10-21 16:20:06] [GET] /api/v1/model/ModelA - Status: È - Latency: 49.334µs
+2025-10-21T16:20:06: [GIN] 2025/10/21 - 16:20:06 | 200 |      69.792µs |             ::1 | GET      "/api/v1/model/ModelA"
+2025-10-21T16:20:17: [2025-10-21 16:20:17] [POST] /api/v1/create - Status: Ǵ - Latency: 30.31175ms
+2025-10-21T16:20:17: [GIN] 2025/10/21 - 16:20:17 | 500 |   30.322458ms |             ::1 | POST     "/api/v1/create"
+2025-10-21T16:20:25: [2025-10-21 16:20:25] [POST] /api/v1/find - Status: È - Latency: 24.74375ms
+2025-10-21T16:20:25: [GIN] 2025/10/21 - 16:20:25 | 200 |   24.801833ms |             ::1 | POST     "/api/v1/find"
+2025-10-21T16:20:49: [2025-10-21 16:20:49] [POST] /api/v1/create - Status: Ǵ - Latency: 45.125µs
+2025-10-21T16:20:49: [GIN] 2025/10/21 - 16:20:49 | 500 |      61.083µs |             ::1 | POST     "/api/v1/create"
+2025-10-21T16:28:35: [2025-10-21 16:28:35] [GET] /api/v1/model/ModelA - Status: È - Latency: 23.375µs
+2025-10-21T16:28:35: [GIN] 2025/10/21 - 16:28:35 | 200 |      37.833µs |             ::1 | GET      "/api/v1/model/ModelA"
+2025-10-21T16:28:44: Successfully connected to Postgres!
+2025-10-21T16:28:44: [GIN-debug] [WARNING] Creating an Engine instance with the Logger and Recovery middleware already attached.
+2025-10-21T16:28:44: 
+2025-10-21T16:28:44: [GIN-debug] [WARNING] Running in "debug" mode. Switch to "release" mode in production.
+2025-10-21T16:28:44:  - using env:	export GIN_MODE=release
+2025-10-21T16:28:44:  - using code:	gin.SetMode(gin.ReleaseMode)
+2025-10-21T16:28:44: 
+2025-10-21T16:28:44: [GIN-debug] GET    /health                   --> sqlconnector/internal/api.(*Handler).HealthCheck-fm (5 handlers)
+2025-10-21T16:28:44: [GIN-debug] GET    /api/v1/models            --> sqlconnector/internal/api.(*Handler).ListModels-fm (5 handlers)
+2025-10-21T16:28:44: [GIN-debug] GET    /api/v1/model/:model      --> sqlconnector/internal/api.(*Handler).GetModelInfo-fm (5 handlers)
+2025-10-21T16:28:44: [GIN-debug] POST   /api/v1/find              --> sqlconnector/internal/api.(*Handler).Find-fm (5 handlers)
+2025-10-21T16:28:44: [GIN-debug] POST   /api/v1/create            --> sqlconnector/internal/api.(*Handler).Create-fm (5 handlers)
+2025-10-21T16:28:44: [GIN-debug] POST   /api/v1/update            --> sqlconnector/internal/api.(*Handler).Update-fm (5 handlers)
+2025-10-21T16:28:44: [GIN-debug] POST   /api/v1/delete            --> sqlconnector/internal/api.(*Handler).Delete-fm (5 handlers)
+2025-10-21T16:28:44: [GIN-debug] [WARNING] You trusted all proxies, this is NOT safe. We recommend you to set a value.
+2025-10-21T16:28:44: Please check https://github.com/gin-gonic/gin/blob/master/docs/doc.md#dont-trust-all-proxies for details.
+2025-10-21T16:28:44: [GIN-debug] Listening and serving HTTP on :8080
+2025-10-21T16:28:54: [2025-10-21 16:28:54] [GET] /api/v1/model/ModelA - Status: È - Latency: 107.209µs
+2025-10-21T16:28:54: [GIN] 2025/10/21 - 16:28:54 | 200 |     144.459µs |             ::1 | GET      "/api/v1/model/ModelA"
+2025-10-21T16:29:07: [2025-10-21 16:29:07] [POST] /api/v1/create - Status: Ǵ - Latency: 132.75µs
+2025-10-21T16:29:07: [GIN] 2025/10/21 - 16:29:07 | 500 |     150.541µs |             ::1 | POST     "/api/v1/create"
+2025-10-21T16:29:49: [2025-10-21 16:29:49] [POST] /api/v1/create - Status: Ǵ - Latency: 8.804541ms
+2025-10-21T16:29:49: [GIN] 2025/10/21 - 16:29:49 | 500 |    8.814625ms |             ::1 | POST     "/api/v1/create"
+2025-10-21T16:30:45: Successfully connected to Postgres!
+2025-10-21T16:30:45: [GIN-debug] [WARNING] Creating an Engine instance with the Logger and Recovery middleware already attached.
+2025-10-21T16:30:45: 
+2025-10-21T16:30:45: [GIN-debug] [WARNING] Running in "debug" mode. Switch to "release" mode in production.
+2025-10-21T16:30:45:  - using env:	export GIN_MODE=release
+2025-10-21T16:30:45:  - using code:	gin.SetMode(gin.ReleaseMode)
+2025-10-21T16:30:45: 
+2025-10-21T16:30:45: [GIN-debug] GET    /health                   --> sqlconnector/internal/api.(*Handler).HealthCheck-fm (5 handlers)
+2025-10-21T16:30:45: [GIN-debug] GET    /api/v1/models            --> sqlconnector/internal/api.(*Handler).ListModels-fm (5 handlers)
+2025-10-21T16:30:45: [GIN-debug] GET    /api/v1/model/:model      --> sqlconnector/internal/api.(*Handler).GetModelInfo-fm (5 handlers)
+2025-10-21T16:30:45: [GIN-debug] POST   /api/v1/find              --> sqlconnector/internal/api.(*Handler).Find-fm (5 handlers)
+2025-10-21T16:30:45: [GIN-debug] POST   /api/v1/create            --> sqlconnector/internal/api.(*Handler).Create-fm (5 handlers)
+2025-10-21T16:30:45: [GIN-debug] POST   /api/v1/update            --> sqlconnector/internal/api.(*Handler).Update-fm (5 handlers)
+2025-10-21T16:30:45: [GIN-debug] POST   /api/v1/delete            --> sqlconnector/internal/api.(*Handler).Delete-fm (5 handlers)
+2025-10-21T16:30:45: [GIN-debug] [WARNING] You trusted all proxies, this is NOT safe. We recommend you to set a value.
+2025-10-21T16:30:45: Please check https://github.com/gin-gonic/gin/blob/master/docs/doc.md#dont-trust-all-proxies for details.
+2025-10-21T16:30:45: [GIN-debug] Listening and serving HTTP on :8080
+2025-10-21T16:30:58: [2025-10-21 16:30:58] [POST] /api/v1/create - Status: É - Latency: 36.399958ms
+2025-10-21T16:30:58: [GIN] 2025/10/21 - 16:30:58 | 201 |   36.421083ms |             ::1 | POST     "/api/v1/create"
+2025-10-21T16:31:06: [2025-10-21 16:31:06] [POST] /api/v1/create - Status: É - Latency: 4.028916ms
+2025-10-21T16:31:06: [GIN] 2025/10/21 - 16:31:06 | 201 |    4.039083ms |             ::1 | POST     "/api/v1/create"
+2025-10-21T16:31:14: [2025-10-21 16:31:14] [POST] /api/v1/create - Status: É - Latency: 4.191125ms
+2025-10-21T16:31:14: [GIN] 2025/10/21 - 16:31:14 | 201 |    4.201417ms |             ::1 | POST     "/api/v1/create"
+2025-10-21T16:31:21: [2025-10-21 16:31:21] [POST] /api/v1/find - Status: È - Latency: 18.666583ms
+2025-10-21T16:31:21: [GIN] 2025/10/21 - 16:31:21 | 200 |     18.6785ms |             ::1 | POST     "/api/v1/find"
+2025-10-21T16:31:31: [2025-10-21 16:31:31] [POST] /api/v1/find - Status: È - Latency: 7.404583ms
+2025-10-21T16:31:31: [GIN] 2025/10/21 - 16:31:31 | 200 |     7.41575ms |             ::1 | POST     "/api/v1/find"
+2025-10-21T16:31:39: [2025-10-21 16:31:39] [POST] /api/v1/update - Status: È - Latency: 8.803ms
+2025-10-21T16:31:39: [GIN] 2025/10/21 - 16:31:39 | 200 |    8.815042ms |             ::1 | POST     "/api/v1/update"
+2025-10-21T16:31:46: [2025-10-21 16:31:46] [POST] /api/v1/find - Status: È - Latency: 2.611542ms
+2025-10-21T16:31:46: [GIN] 2025/10/21 - 16:31:46 | 200 |    2.621375ms |             ::1 | POST     "/api/v1/find"
+2025-10-21T16:31:52: [2025-10-21 16:31:52] [POST] /api/v1/delete - Status: È - Latency: 5.458542ms
+2025-10-21T16:31:52: [GIN] 2025/10/21 - 16:31:52 | 200 |    5.469959ms |             ::1 | POST     "/api/v1/delete"
+2025-10-21T16:31:59: [2025-10-21 16:31:59] [POST] /api/v1/find - Status: È - Latency: 2.34475ms
+2025-10-21T16:31:59: [GIN] 2025/10/21 - 16:31:59 | 200 |    2.355333ms |             ::1 | POST     "/api/v1/find"
+2025-10-21T16:32:07: [2025-10-21 16:32:07] [POST] /api/v1/find - Status: È - Latency: 2.471292ms
+2025-10-21T16:32:07: [GIN] 2025/10/21 - 16:32:07 | 200 |    2.480625ms |             ::1 | POST     "/api/v1/find"
+2025-10-21T16:32:15: [2025-10-21 16:32:15] [POST] /api/v1/find - Status: È - Latency: 2.50575ms
+2025-10-21T16:32:15: [GIN] 2025/10/21 - 16:32:15 | 200 |    2.517084ms |             ::1 | POST     "/api/v1/find"
+2025-10-21T16:36:28: [2025-10-21 16:36:28] [POST] /api/v1/find - Status: È - Latency: 2.347417ms
+2025-10-21T16:36:28: [GIN] 2025/10/21 - 16:36:28 | 200 |    2.364584ms |             ::1 | POST     "/api/v1/find"

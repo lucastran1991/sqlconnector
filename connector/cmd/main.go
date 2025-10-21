@@ -14,7 +14,7 @@ func main() {
 	log.Println("🚀 Starting SQL Connector API Server...")
 
 	// Load database configuration
-	db.LoadDBConfigFromFile("../../postgres.config")
+	db.LoadDBConfigFromFile("../postgres.config")
 	dbConn, err := db.Connect()
 	if err != nil {
 		log.Fatalf("❌ Failed to connect to the database: %v", err)
@@ -23,7 +23,7 @@ func main() {
 	log.Println("✅ Database connected successfully")
 
 	// Load model mappings
-	err = models.LoadFieldMappings("../../Schema/models_map.json")
+	err = models.LoadFieldMappings("../schema/models_map.json")
 	if err != nil {
 		log.Fatalf("❌ Failed to load field mappings: %v", err)
 	}
